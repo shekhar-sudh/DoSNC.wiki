@@ -1,6 +1,6 @@
 # DoSNC Utility - Automated SNC Management for the SAP Systems				
 [Note - This project utilizes Venafi as a reference CA (certificate authority) & utilizes its API for servicing PSE certificates. With minimal changes, this code can be reused with any other CA & its provided API]				
-## Option 01	Implementation of the SNC on the SAP System for the first time using the DoSNC Utility.			
+## Option 01 - Implementation of the SNC on the SAP System for the first time using the DoSNC Utility.			
 	1	Manual Task	Validate that there is no PSE present in SAP SNC Cryptolib - via STRUSTSSO2.	
 	2	Automated via DoSNC	Run DoSNC with ENROLL option - e.g. - "./DoSNC ENROLL ABAP D00". DoSNC utility will perform following tasks for you -	
 			a. Create the SAPSNCS.pse in the instance SECUDIR.	
@@ -16,7 +16,7 @@
 	4	Manual Task	Login using SNC - it should already be working now with the SNC PSE.	
 	5	Manual Task	Import the SAPSNCS.pse file in SAP SNC Cryptolib - via STRUSTSSO2.	
 
-## Option 02	Renewal of the SNC implementation on the SAP System using the DoSNC Utility.			
+## Option 02 - Renewal of the SNC implementation on the SAP System using the DoSNC Utility.			
 	1	Manual Task	Delete the expiring SNC PSE present in SAP SNC Cryptolib - via STRUSTSSO2.	
 	2	Automated via DoSNC	Run DoSNC with RENEW option - e.g. - "./DoSNC RENEW ABAP D00". DoSNC utility will perform following tasks for you -	
 			a. Create the new SAPSNCS.pse in the instance SECUDIR.	
